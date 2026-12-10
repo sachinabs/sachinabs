@@ -4,9 +4,9 @@ from datetime import date
 from pathlib import Path
 import re
 
-# Experience started in February 2022
-START_YEAR = 2022
-START_MONTH = 2
+# Experience started in May 2019
+START_YEAR = 2019
+START_MONTH = 5
 
 # Find repository root:
 # scripts/update_experience.py -> scripts -> repository root
